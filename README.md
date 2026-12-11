@@ -67,4 +67,11 @@ python3 tools/build_skin.py <图片目录> hooks/frames_deepseek.ts SVG_BODY_DEE
 
 ## 协议
 
-代码 MIT。角色形象是作者原创，欢迎拿去玩，商用请先打招呼。
+- 代码：MIT，见 `LICENSE`
+- Claude 娘、DeepSeek 娘的图片（`hooks/frames.ts`、`hooks/frames_deepseek.ts` 里的图像数据和 `.claude-plugin/icon.png`）：CC BY-NC 4.0，个人使用、转发随意，不要拿去卖。和 [claude-niang-stickers](https://github.com/dugujun123/claude-niang-stickers)、[claude-niang-desktop](https://github.com/dugujun123/claude-niang-desktop) 一致
+
+## 其他作品
+
+- [claude-niang-desktop](https://github.com/dugujun123/claude-niang-desktop)：Claude 娘桌宠，待在桌面上跟着 Claude Code 干活
+- [claude-niang-stickers](https://github.com/dugujun123/claude-niang-stickers)：Claude 娘表情包 16 张
+- [claude-baton](https://github.com/dugujun123/claude-baton)：主模型用不了时，把会话交给后台另一个 Agent 接着干
